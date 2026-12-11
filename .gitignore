@@ -1,0 +1,10 @@
+# Build outputs
+cs240StreamingService
+cs240StreamingServicePhaseb
+Project_2/main-phase02/bin/
+*.o
+*.exe
+
+# OS / editor files
+desktop.ini
+.DS_Store
